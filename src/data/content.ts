@@ -232,4 +232,33 @@ export const siteConfig = {
       email: 'Shareef@nilorawater.com',
     },
   ],
+  faqs: [
+    {
+      question: 'What is Nilora Water with Minerals?',
+      plainAnswer:
+        'Nilora is a mineral-enriched packaged drinking water brand inspired by the Nila (Bharathappuzha) river in Kerala, India. Bottled by Greenway Beverages using a fully automated purification, filling, and packing system, Nilora delivers crisp, hygienic hydration for homes, hospitality, offices, and retail.',
+    },
+    {
+      question: 'Who manages operations for Nilora?',
+      plainAnswer:
+        'Nilora’s operations team and business execution are supported by Essar Enterprises (https://www.essarenterprises.co.in/), working alongside Greenway Beverages in Naripparamba, Ponnani, Malappuram, Kerala.',
+      linkLabel: 'Essar Enterprises',
+      linkUrl: 'https://www.essarenterprises.co.in/',
+    },
+    {
+      question: 'What bottle sizes does Nilora offer?',
+      plainAnswer:
+        'Nilora is available in 500 mL personal bottles, 1 Ltr classic bottles, 2 Ltr hygienically sealed dispenser jars, and wholesale bulk shrink-wrapped cases for supermarkets, hotels, corporate offices, and events.',
+    },
+    {
+      question: 'Where is Nilora bottled and distributed?',
+      plainAnswer:
+        'Nilora is bottled by Greenway Beverages at Naripparamba, Ponnani, Malappuram – 673644, Kerala, India, and supplies retail, wholesale, hospitality, and institutional partners across Ponnani, Malappuram, and wider Kerala.',
+    },
+    {
+      question: 'How can I order Nilora wholesale or become a distributor?',
+      plainAnswer:
+        'You can contact our leadership team directly by emailing husain@nilorawater.com, calling +91 99478 61886, or submitting a wholesale inquiry through the Contact section on nilorawater.com.',
+    },
+  ],
 } as const

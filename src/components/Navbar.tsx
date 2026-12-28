@@ -13,6 +13,7 @@ const SECTION_THEMES: Array<{ selector: string; navId: string; theme: NavTheme }
   { selector: '#purity', navId: '/#purity', theme: 'dark' },
   { selector: '#distribution', navId: '/#distribution', theme: 'dark' },
   { selector: '#founder', navId: '/#founder', theme: 'dark' },
+  { selector: '#faq', navId: '/#contact', theme: 'dark' },
   { selector: '#contact', navId: '/#contact', theme: 'dark' },
   { selector: 'footer', navId: '', theme: 'light' },
 ]

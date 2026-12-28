@@ -1,30 +1,181 @@
 ---
 import '../index.css'
+import { siteConfig } from '../data/content'
 
 interface Props {
   title?: string
   description?: string
+  canonicalPath?: string
+  noIndex?: boolean
 }
 
 const {
-  title = 'Nilora — Water with Minerals | Greenway Beverages',
-  description = 'Nilora is pure mineral water from the shore of Nila (Bharathappuzha), bottled by Greenway Beverages in Ponnani, Malappuram, Kerala.',
+  title = 'Nilora — Water with Minerals | Greenway Beverages, Ponnani, Kerala',
+  description = 'Nilora is pure mineral water from the shore of Nila (Bharathappuzha), bottled by Greenway Beverages in Ponnani, Malappuram, Kerala, with operations managed by Essar Enterprises. Available in 500 mL, 1 Ltr, 2 Ltr, and wholesale bulk packs.',
+  canonicalPath = '/',
+  noIndex = false,
 } = Astro.props
+
+const siteUrl = 'https://nilorawater.com'
+const canonicalUrl = new URL(canonicalPath, siteUrl).toString()
+const ogImageUrl = new URL('/assets/hero-river-4k.jpg', siteUrl).toString()
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${siteUrl}/#website`,
+      url: siteUrl,
+      name: 'Nilora — Water with Minerals',
+      description,
+      inLanguage: 'en-IN',
+      publisher: { '@id': `${siteUrl}/#organization` },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://www.essarenterprises.co.in/#organization',
+      name: 'Essar Enterprises',
+      url: 'https://www.essarenterprises.co.in/',
+      description:
+        'Official operations partner and operations team supporting Nilora (Water with Minerals) and Greenway Beverages.',
+    },
+    {
+      '@type': ['Organization', 'LocalBusiness'],
+      '@id': `${siteUrl}/#organization`,
+      name: 'Nilora — Greenway Beverages',
+      alternateName: ['Nilora Water', 'Nilora Water with Minerals'],
+      url: siteUrl,
+      logo: new URL('/assets/nilora-logo-blue.png', siteUrl).toString(),
+      image: ogImageUrl,
+      email: siteConfig.primaryEmail,
+      telephone: '+91-99478-61886',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Naripparamba',
+        addressLocality: 'Ponnani',
+        addressRegion: 'Kerala',
+        postalCode: '673644',
+        addressCountry: 'IN',
+      },
+      areaServed: [
+        { '@type': 'City', name: 'Ponnani' },
+        { '@type': 'AdministrativeArea', name: 'Malappuram' },
+        { '@type': 'AdministrativeArea', name: 'Kerala' },
+      ],
+      brand: {
+        '@type': 'Brand',
+        name: 'Nilora',
+        slogan: 'Water with Minerals — From the Shore of Nila',
+      },
+      department: {
+        '@type': 'Organization',
+        name: 'Operations Team — Essar Enterprises',
+        url: 'https://www.essarenterprises.co.in/',
+      },
+      parentOrganization: { '@id': 'https://www.essarenterprises.co.in/#organization' },
+      sameAs: ['https://www.essarenterprises.co.in/'],
+      contactPoint: siteConfig.directors.map((d) => ({
+        '@type': 'ContactPoint',
+        contactType: 'sales',
+        name: d.name,
+        telephone: d.phone,
+        email: d.email,
+        areaServed: 'IN',
+        availableLanguage: ['English', 'Malayalam'],
+      })),
+    },
+    {
+      '@type': 'ItemList',
+      '@id': `${siteUrl}/#products`,
+      name: 'Nilora Mineral Water Product Lineup',
+      itemListElement: siteConfig.products.map((product, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'Product',
+          name: `Nilora ${product.name}`,
+          description: product.summary,
+          image: new URL(product.image, siteUrl).toString(),
+          brand: { '@type': 'Brand', name: 'Nilora' },
+          manufacturer: { '@id': `${siteUrl}/#organization` },
+        },
+      })),
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${siteUrl}/#faq`,
+      mainEntity: siteConfig.faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: faq.plainAnswer,
+        },
+      })),
+    },
+  ],
+}
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta
+      name="keywords"
+      content="Nilora, Nilora water, Nilora water with minerals, Greenway Beverages, Essar Enterprises, mineral water Ponnani, mineral water Malappuram, packaged drinking water Kerala, Bharathappuzha Nila river water, wholesale water supplier Kerala, 500ml water bottle, 1L mineral water, 2L water jar"
+    />
+    <meta name="author" content="Greenway Beverages & Essar Enterprises" />
+    <meta
+      name="robots"
+      content={
+        noIndex
+          ? 'noindex, follow'
+          : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+      }
+    />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/png" href="/assets/nilora-mark-blue.png" />
+
+    <!-- Local SEO / Geo Meta Tags -->
+    <meta name="geo.region" content="IN-KL" />
+    <meta name="geo.placename" content="Ponnani, Malappuram, Kerala" />
+    <meta name="geo.position" content="10.7677;75.9252" />
+    <meta name="ICBM" content="10.7677, 75.9252" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="Nilora — Water with Minerals" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:alt" content="Nilora Water with Minerals bottle at the shore of Nila river" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- Theme color matching Nilora Deep River Blue -->
+    <meta name="theme-color" content="#1F5473" />
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
+
+    <!-- SEO / AEO / GEO JSON-LD Knowledge Graph -->
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   </head>
   <body class="min-h-screen bg-surface text-ink">
     <slot />
