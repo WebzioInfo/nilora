@@ -1,0 +1,91 @@
+---
+import Layout from '../layouts/Layout.astro'
+import { Navbar } from '../components/Navbar'
+import { Footer } from '../components/Footer'
+import { siteConfig } from '../data/content'
+---
+
+<Layout
+  title="Privacy Policy | Nilora — Water with Minerals"
+  description="Privacy Policy for the static Nilora website operated by Greenway Beverages."
+>
+  <Navbar client:load />
+
+  <main class="bg-surface-ice pt-32 pb-24">
+    <div class="mx-auto max-w-3xl px-6 lg:px-8">
+      <p class="text-xs font-bold tracking-[0.16em] text-nila-emerald-dark uppercase">
+        Legal
+      </p>
+      <h1 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-nila-blue-dark sm:text-4xl">
+        Privacy Policy
+      </h1>
+      <p class="mt-3 text-sm text-ink-muted">
+        Last updated: December 2026 · {siteConfig.company} ({siteConfig.brand})
+      </p>
+
+      <div class="mt-10 space-y-8 rounded-2xl border border-border-clean bg-white p-8 shadow-sm sm:p-10">
+        <section>
+          <h2 class="font-display text-lg font-bold text-nila-blue-dark">
+            1. Static Website — No Tracking or Backend Storage
+          </h2>
+          <p class="mt-2.5 text-sm leading-relaxed text-ink-muted">
+            <strong>{siteConfig.website}</strong> is a static informational marketing website. We do not operate user accounts, do not run advertising trackers, and do not store personal data submitted through this site in any database.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-lg font-bold text-nila-blue-dark">
+            2. Business Inquiries
+          </h2>
+          <p class="mt-2.5 text-sm leading-relaxed text-ink-muted">
+            When you use the inquiry form on our Contact section, your device opens your own email client via a pre-filled <code>mailto:</code> link. Any information you choose to send is transmitted directly to our leadership team by email and used solely to respond to your business or order request.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-lg font-bold text-nila-blue-dark">
+            3. Third-Party Hosting &amp; Fonts
+          </h2>
+          <p class="mt-2.5 text-sm leading-relaxed text-ink-muted">
+            This website is hosted on modern static cloud infrastructure and loads webfonts from Google Fonts. Standard technical request logs (such as IP address or browser type) may be handled by those providers according to their respective privacy policies.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-lg font-bold text-nila-blue-dark">
+            4. Content Accuracy Notice
+          </h2>
+          <p class="mt-2.5 text-sm leading-relaxed text-ink-muted">
+            Certain visual mockups and copy may be AI-assisted or representative. For details on limitations and verification, please review our{' '}
+            <a href="/terms" class="font-semibold text-nila-blue hover:underline">
+              Terms &amp; Conditions
+            </a>.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="font-display text-lg font-bold text-nila-blue-dark">
+            5. Contact Us
+          </h2>
+          <p class="mt-2.5 text-sm leading-relaxed text-ink-muted">
+            For any privacy-related questions, reach out to {siteConfig.company}, {siteConfig.address}, or email{' '}
+            <a href={`mailto:${siteConfig.primaryEmail}`} class="font-semibold text-nila-blue hover:underline">
+              {siteConfig.primaryEmail}
+            </a>.
+          </p>
+        </section>
+      </div>
+
+      <div class="mt-8">
+        <a
+          href="/"
+          class="inline-flex items-center rounded-lg bg-nila-blue px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-nila-blue-dark"
+        >
+          &larr; Back to Home
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <Footer />
+</Layout>

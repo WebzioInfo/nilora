@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { siteConfig } from '../data/content'
+import { WaveMark } from './WaveMark'
 
 export function StorySection() {
   return (
@@ -7,25 +8,24 @@ export function StorySection() {
       id="story"
       className="relative overflow-hidden bg-nila-emerald py-20 text-white lg:py-28"
     >
-      {/* Subtle decorative Nilora N-wave brand mark */}
-      <img
-        src="/assets/nilora-mark-cream.png"
-        alt=""
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-12 -bottom-12 h-72 w-auto opacity-15 lg:h-96"
+      {/* Single signature Nilora N-wave brand mark (Cream on Emerald) */}
+      <WaveMark
+        tone="cream"
+        rotate={-6}
+        className="absolute -right-12 -bottom-12 h-72 w-auto opacity-[0.17] lg:h-[26rem]"
       />
 
       <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-12 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.25 }}
+          viewport={{ once: false, amount: 0.25 }}
           transition={{ duration: 0.6 }}
           className="lg:col-span-6"
         >
-          <p className="text-xs font-bold tracking-[0.18em] text-nila-cream uppercase">
+          {/* <p className="text-xs font-bold tracking-[0.18em] text-nila-cream uppercase">
             {siteConfig.story.eyebrow}
-          </p>
+          </p> */}
           <h2 className="mt-3 font-display text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
             {siteConfig.story.title}
           </h2>
@@ -56,7 +56,7 @@ export function StorySection() {
         <motion.div
           initial={{ opacity: 0, scale: 0.97 }}
           whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true, amount: 0.25 }}
+          viewport={{ once: false, amount: 0.25 }}
           transition={{ duration: 0.6 }}
           className="lg:col-span-6"
         >

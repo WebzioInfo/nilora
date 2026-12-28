@@ -17,12 +17,18 @@ export const siteConfig = {
   address: 'Naripparamba, Ponnani, Malappuram – 673644, Kerala, India',
   website: 'nilorawater.com',
   primaryEmail: 'husain@nilorawater.com',
+  operationsPartner: {
+    label: 'Operations Team',
+    name: 'Essar Enterprises',
+    url: 'https://www.essarenterprises.co.in/',
+    logo: '/assets/essar-logo-white.png',
+  },
   nav: [
-    { label: 'Products', href: '#products' },
-    { label: 'Our Story', href: '#story' },
-    { label: 'Purity', href: '#purity' },
-    { label: 'Distribution', href: '#distribution' },
-    { label: 'Contact', href: '#contact' },
+    { label: 'Products', href: '/#products' },
+    { label: 'Our Story', href: '/#story' },
+    { label: 'Purity', href: '/#purity' },
+    { label: 'Distribution', href: '/#distribution' },
+    { label: 'Contact', href: '/#contact' },
   ],
   hero: {
     primaryCta: { label: 'Explore Products', href: '#products' },
@@ -206,7 +212,7 @@ export const siteConfig = {
   directors: [
     {
       name: 'Hussain Deenar',
-      role: 'Director',
+      role: 'Founder',
       phone: '+91 99478 61886',
       phoneHref: 'tel:+919947861886',
       email: 'husain@nilorawater.com',

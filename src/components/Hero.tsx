@@ -20,7 +20,7 @@ export function Hero() {
 
   return (
     <section
-      className="relative flex h-[calc(100svh-72px)] min-h-[540px] w-full items-center overflow-hidden bg-nila-blue-dark"
+      className="relative flex h-[100svh] min-h-[600px] w-full items-center overflow-hidden bg-nila-blue-dark"
       aria-label="Nilora brand showcase"
     >
       {/* Clean Crossfade Background Images — zero zoom/scale */}
@@ -70,12 +70,12 @@ export function Hero() {
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
             >
-              <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 backdrop-blur-sm">
+              {/* <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 backdrop-blur-sm">
                 <Droplets className="h-3.5 w-3.5 text-nila-cream" />
                 <span className="text-xs font-semibold tracking-wider text-white uppercase">
                   {current.eyebrow}
                 </span>
-              </div>
+              </div> */}
 
               <h1 className="font-display text-4xl font-extrabold leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-6xl">
                 {current.title}
