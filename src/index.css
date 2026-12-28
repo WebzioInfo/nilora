@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/*
+ * Official Nilora Brand Identity Tokens
+ * Sampled directly from Nilora Identity Design by Brandlearner / Close Communications, Calicut.
+ */
+@theme {
+  --color-nila-blue: #1f5473;
+  --color-nila-blue-dark: #13384e;
+  --color-nila-emerald: #01af70;
+  --color-nila-emerald-dark: #00915c;
+  --color-nila-cream: #fef7a7;
+  --color-nila-cream-soft: #fdfae0;
+
+  --color-surface: #ffffff;
+  --color-surface-ice: #f3f7fa;
+  --color-ink: #0f2533;
+  --color-ink-muted: #4f6473;
+  --color-border-clean: #dce5ec;
+
+  /* Crisp geometric sans-serif — no curvy/serif fonts */
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--color-nila-emerald);
+    color: #ffffff;
+  }
+}
