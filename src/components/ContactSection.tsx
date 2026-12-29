@@ -82,7 +82,7 @@ export function ContactSection() {
             <div className="mt-6 overflow-hidden rounded-xl border border-border-clean">
               <img
                 src="/assets/business-cards.jpg"
-                alt="Nilora Greenway Beverages corporate identity cards"
+                alt="Nilora Greenway Manufactures corporate identity cards"
                 className="aspect-[16/7.5] w-full object-cover"
               />
             </div>

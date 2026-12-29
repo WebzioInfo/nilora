@@ -1,7 +1,14 @@
 User-agent: *
 Allow: /
 
-# Explicitly allow AI Answer & Generative Search Engines (AEO / GEO)
+# Search & Rich Preview Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI Answer & Generative Search Engines (AEO / GEO)
 User-agent: GPTBot
 Allow: /
 
@@ -14,10 +21,20 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-Web
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://nilorawater.com/sitemap.xml
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: https://nilora-marketing.vercel.app/sitemap.xml
+Host: https://nilora-marketing.vercel.app

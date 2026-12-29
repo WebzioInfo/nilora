@@ -13,9 +13,9 @@ export const siteConfig = {
   brand: 'Nilora',
   tagline: 'Water with Minerals',
   originLine: 'From the Shore of Nila',
-  company: 'Greenway Beverages',
+  company: 'Greenway Manufactures',
   address: 'Naripparamba, Ponnani, Malappuram – 673644, Kerala, India',
-  website: 'nilorawater.com',
+  website: 'nilora-marketing.vercel.app',
   primaryEmail: 'husain@nilorawater.com',
   operationsPartner: {
     label: 'Operations Team',
@@ -44,7 +44,7 @@ export const siteConfig = {
     {
       id: 'origin',
       tab: 'Origin',
-      eyebrow: 'Greenway Beverages · Ponnani, Kerala',
+      eyebrow: 'Greenway Manufactures · Ponnani, Kerala',
       title: 'Pure Mineral Water from the Shore of Nila.',
       description:
         'Enriched with essential minerals and bottled through a fully automated purification, filling, and packing system inspired by the calm flow of Bharathappuzha.',
@@ -199,7 +199,7 @@ export const siteConfig = {
     eyebrow: 'Distribution & Fleet',
     title: 'Built for reliable wholesale, retail, and institutional delivery.',
     description:
-      'From neighborhood supermarkets and coastal resorts to corporate offices and large-scale events, Greenway Beverages backs Nilora with dependable fleet logistics, branded visibility, and direct director-level partner support.',
+      'From neighborhood supermarkets and coastal resorts to corporate offices and large-scale events, Greenway Manufactures backs Nilora with dependable fleet logistics, branded visibility, and direct director-level partner support.',
     points: [
       'Supermarkets, hypermarkets & convenience chains',
       'Hotels, cafes, catering & banquet venues',
@@ -236,12 +236,12 @@ export const siteConfig = {
     {
       question: 'What is Nilora Water with Minerals?',
       plainAnswer:
-        'Nilora is a mineral-enriched packaged drinking water brand inspired by the Nila (Bharathappuzha) river in Kerala, India. Bottled by Greenway Beverages using a fully automated purification, filling, and packing system, Nilora delivers crisp, hygienic hydration for homes, hospitality, offices, and retail.',
+        'Nilora is a mineral-enriched packaged drinking water brand inspired by the Nila (Bharathappuzha) river in Kerala, India. Manufactured by Greenway Manufactures using a fully automated purification, filling, and packing system, Nilora delivers crisp, hygienic hydration for homes, hospitality, offices, and retail.',
     },
     {
       question: 'Who manages operations for Nilora?',
       plainAnswer:
-        'Nilora’s operations team and business execution are supported by Essar Enterprises (https://www.essarenterprises.co.in/), working alongside Greenway Beverages in Naripparamba, Ponnani, Malappuram, Kerala.',
+        'Nilora’s operations team and business execution are supported by Essar Enterprises (https://www.essarenterprises.co.in/), working alongside Greenway Manufactures in Naripparamba, Ponnani, Malappuram, Kerala.',
       linkLabel: 'Essar Enterprises',
       linkUrl: 'https://www.essarenterprises.co.in/',
     },
@@ -253,12 +253,12 @@ export const siteConfig = {
     {
       question: 'Where is Nilora bottled and distributed?',
       plainAnswer:
-        'Nilora is bottled by Greenway Beverages at Naripparamba, Ponnani, Malappuram – 673644, Kerala, India, and supplies retail, wholesale, hospitality, and institutional partners across Ponnani, Malappuram, and wider Kerala.',
+        'Nilora is manufactured by Greenway Manufactures at Naripparamba, Ponnani, Malappuram – 673644, Kerala, India, and supplies retail, wholesale, hospitality, and institutional partners across Ponnani, Malappuram, Thrissur, Kozhikode, Palakkad, and wider Kerala.',
     },
     {
       question: 'How can I order Nilora wholesale or become a distributor?',
       plainAnswer:
-        'You can contact our leadership team directly by emailing husain@nilorawater.com, calling +91 99478 61886, or submitting a wholesale inquiry through the Contact section on nilorawater.com.',
+        'You can contact our leadership team directly by emailing husain@nilorawater.com, calling +91 99478 61886, or submitting a wholesale inquiry through the Contact section on nilora-marketing.vercel.app.',
     },
   ],
 } as const

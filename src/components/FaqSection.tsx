@@ -17,7 +17,7 @@ export function FaqSection() {
             Frequently Asked Questions
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-sm text-ink-muted sm:text-base">
-            Key details about Nilora, Greenway Beverages, our product range, and operations partner{' '}
+            Key details about Nilora, Greenway Manufactures, our product range, and operations partner{' '}
             <a
               href={siteConfig.operationsPartner.url}
               target="_blank"

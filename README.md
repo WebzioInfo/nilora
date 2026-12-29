@@ -1,6 +1,8 @@
 # Nilora — Water with Minerals
 
-Official static marketing website for **Nilora** (*Water with Minerals*), bottled by **Greenway Beverages**, Naripparamba, Ponnani, Malappuram – 673644, Kerala, India.
+Official static marketing website for **Nilora** (*Water with Minerals*), manufactured by **Greenway Manufactures**, Naripparamba, Ponnani, Malappuram – 673644, Kerala, India, with operations managed by [Essar Enterprises](https://www.essarenterprises.co.in/).
+
+Live URL: https://nilora-marketing.vercel.app
 
 ## Tech Stack
 - **Astro 5** (static HTML output, islands architecture)
